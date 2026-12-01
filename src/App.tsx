@@ -77,7 +77,7 @@ function App() {
       note: "Ces quatre modules peuvent être suivis indépendamment ou dans le cadre d'un parcours global de 14 heures.",
       modules: [
         { name: "Déontologie et bonnes pratiques professionnelles", duration: "3 h", description: "Obligations déontologiques, loyauté, transparence, responsabilité et devoir de conseil." },
-        { name: "Lutte contre les discriminations", duration: "3 h", description: "Cadre légal, prévention des discriminations dans la location et la transaction, bonnes pratiques professionnelles." },
+        { name: "Prévention des discriminations", duration: "3 h", description: "Cadre légal, prévention des discriminations dans la location et la transaction, bonnes pratiques professionnelles." },
         { name: "Lutte contre le blanchiment et obligations TRACFIN", duration: "4 h", description: "Obligations de vigilance, identification des clients, détection des opérations suspectes et procédures de signalement." },
         { name: "Protection du consommateur immobilier", duration: "4 h", description: "Information précontractuelle, publicité immobilière, démarchage, droit de rétractation et médiation." }
       ]
@@ -197,10 +197,10 @@ function App() {
               <h1 className="mt-6 font-poppins text-4xl font-bold leading-[1.1] tracking-tight text-navy sm:text-5xl">
                 Formations juridiques et immobilières certifiées
               </h1>
-              <p className="mt-6 max-w-2xl font-inter text-lg leading-relaxed text-gray-700">
-                Transmettre la rigueur juridique et la passion de l'immobilier aux professionnels d'aujourd'hui et de demain.
-              </p>
-              <div className="mt-6 max-w-2xl space-y-3 font-inter text-base leading-relaxed text-gray-600">
+              <div className="mt-6 max-w-2xl space-y-4 font-inter text-lg leading-relaxed text-gray-700">
+                <p>
+                  Transmettre la rigueur juridique et la passion de l'immobilier aux professionnels d'aujourd'hui et de demain.
+                </p>
                 <p>
                   AD Formation accompagne les professionnels de l'immobilier dans leurs obligations de formation continue et propose des parcours de formation initiale adaptés aux nouveaux entrants, sous réserve des évolutions réglementaires à venir.
                 </p>
@@ -289,7 +289,7 @@ function App() {
                       Cette transition m'a permis de comprendre les défis quotidiens des professionnels de l'immobilier et d'identifier les lacunes de formation les plus critiques. C'est cette expérience concrète qui nourrit aujourd'hui mes formations, rendant chaque session pertinente et applicable immédiatement.
                     </p>
                     <p>
-                      Je crois fermement que la culture du droit immobilier s'acquiert en ancrant des réflexes professionnels. Mon objectif est de garantir aux apprenants un niveau de compétences et de professionnalisme à la hauteur des exigences du métier.
+                      Je crois fermement que la culture du droit immobilier et de son environnement s'acquiert en ancrant des réflexes professionnels. Mon objectif est de garantir aux apprenants un niveau de compétences et de professionnalisme à la hauteur des exigences du métier.
                     </p>
                     <p>
                       Ma pédagogie s'appuie sur des méthodes actives : études de cas réels, jeux de rôle, simulations d'entretiens clients... Le but étant de créer un environnement d'apprentissage stimulant où chaque participant développe sa confiance professionnelle tout en maîtrisant les aspects techniques et juridiques indispensables.
@@ -297,7 +297,7 @@ function App() {
                   </div>
                 )}
                 <ul className="mt-8 flex flex-wrap gap-3">
-                  {['Double expertise Avocat / Immobilier', "+4 ans d'enseignement", 'Méthodes actives & ludopédagogie'].map((item) => (
+                  {['Double expertise Droit / Immobilier', "+4 ans d'enseignement", 'Méthodes actives & ludopédagogie'].map((item) => (
                     <li key={item} className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 font-inter text-sm font-medium text-navy ring-1 ring-black/5">
                       <CheckCircle className="h-4 w-4 text-coral-strong" aria-hidden="true" />
                       {item}
