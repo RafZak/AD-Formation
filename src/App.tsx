@@ -234,7 +234,7 @@ function App() {
                       <Users className="h-5 w-5 text-coral-strong" aria-hidden="true" />
                     </span>
                     <span className="font-inter text-gray-700">
-                      <strong className="font-poppins text-xl font-bold text-navy">+800</strong> apprenants formés
+                      <strong className="font-poppins text-xl font-bold text-navy">+1 500</strong> apprenants formés
                     </span>
                   </li>
                   <li className="flex items-center gap-4 py-4">
@@ -482,7 +482,7 @@ function App() {
                   <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-coral-soft">
                     <Users className="h-7 w-7 text-coral-strong" aria-hidden="true" />
                   </span>
-                  <p className="mt-5 font-poppins text-4xl font-bold tabular-nums text-navy">+800</p>
+                  <p className="mt-5 font-poppins text-4xl font-bold tabular-nums text-navy">+1 500</p>
                   <p className="mt-1 font-inter text-gray-600">Apprenants formés</p>
                 </div>
                 <div className={`${card} p-8 text-center`}>
