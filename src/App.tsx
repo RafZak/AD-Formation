@@ -574,7 +574,7 @@ function App() {
                 <input type="hidden" name="_subject" value="Nouvelle demande de contact - AD Formation" />
                 <input type="hidden" name="_captcha" value="false" />
                 <input type="hidden" name="_template" value="table" />
-                <input type="hidden" name="_next" value="https://adformation.pro" />
+                <input type="hidden" name="_next" value="https://adformation.pro/merci" />
                 <h3 className="font-poppins text-xl font-semibold text-navy">
                   Définissons ensemble la solution la plus adaptée à votre situation
                 </h3>
